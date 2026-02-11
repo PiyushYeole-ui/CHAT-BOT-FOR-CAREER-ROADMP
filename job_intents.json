@@ -1,0 +1,230 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "is anyone there",
+        "good morning",
+        "good evening",
+        "hi there",
+        "hey buddy",
+        "career help",
+        "need guidance"
+      ],
+      "responses": [
+        "Hello! Tell me your situation — student, graduate, or working professional?",
+        "Hi. What exactly are you confused about in your career?",
+        "Let’s get clear. What stage are you in right now?"
+      ]
+    },
+
+    {
+      "tag": "career_confusion",
+      "patterns": [
+        "i am confused about my career",
+        "i dont know what to do",
+        "i feel lost",
+        "no clarity in career",
+        "career tension",
+        "what should i do in life",
+        "i have no direction",
+        "career ka kya karu",
+        "i am confused after graduation",
+        "i feel stuck"
+      ],
+      "responses": [
+        "Stop overthinking. First identify 3 things: what you enjoy, what you are good at, and what pays well. The intersection is your direction.",
+        "Clarity doesn’t come from thinking — it comes from trying. Start small projects, internships, or online courses to test options."
+      ]
+    },
+
+    {
+      "tag": "career_after_graduation",
+      "patterns": [
+        "what to do after graduation",
+        "career options after college",
+        "after degree what next",
+        "job or study after graduation",
+        "after btech what to do",
+        "after bcom what to do",
+        "after bsc career options"
+      ],
+      "responses": [
+        "You have 4 realistic options: job, higher studies, competitive exams, or skill-based specialization. Choose based on financial situation and interest.",
+        "If you lack skills, don’t rush into masters. Build practical skills first."
+      ]
+    },
+
+    {
+      "tag": "data_science_roadmap",
+      "patterns": [
+        "how to become data scientist",
+        "data science roadmap",
+        "career in data science",
+        "data science kaise bane",
+        "what to learn for data science",
+        "data scientist skills"
+      ],
+      "responses": [
+        "Step 1: Python and SQL. Step 2: Statistics and probability. Step 3: Data analysis with Pandas and visualization. Step 4: Machine learning. Step 5: Build 5 real-world projects and publish on GitHub.",
+        "Without projects, data science is just theory. Focus on portfolio over certificates."
+      ]
+    },
+
+    {
+      "tag": "web_development_roadmap",
+      "patterns": [
+        "how to become web developer",
+        "web development roadmap",
+        "frontend or backend",
+        "full stack developer guide",
+        "web dev kaise start kare"
+      ],
+      "responses": [
+        "Start with HTML, CSS, and JavaScript. Then learn React for frontend or Node.js for backend. Build real projects and deploy them.",
+        "Don’t jump into frameworks without understanding basics."
+      ]
+    },
+
+    {
+      "tag": "cybersecurity_roadmap",
+      "patterns": [
+        "how to get into cybersecurity",
+        "cyber security roadmap",
+        "ethical hacking career",
+        "cybersecurity skills"
+      ],
+      "responses": [
+        "Start with networking fundamentals, Linux, and security basics. Then move to penetration testing and tools like Metasploit and Wireshark.",
+        "Cybersecurity needs strong fundamentals, not shortcut courses."
+      ]
+    },
+
+    {
+      "tag": "resume_tips",
+      "patterns": [
+        "how to make resume",
+        "resume tips",
+        "improve resume",
+        "resume for freshers",
+        "cv kaise banaye"
+      ],
+      "responses": [
+        "Keep resume 1 page. Focus on projects, measurable results, and skills. Remove irrelevant hobbies.",
+        "If your resume has no projects, that’s the real problem — fix that first."
+      ]
+    },
+
+    {
+      "tag": "internship_guidance",
+      "patterns": [
+        "how to get internship",
+        "where to find internships",
+        "internship kaise milegi",
+        "internship for freshers"
+      ],
+      "responses": [
+        "Apply daily on LinkedIn, Internshala, and company career pages. Send cold emails with project proof.",
+        "Don’t wait for perfect skills. Apply while learning."
+      ]
+    },
+
+    {
+      "tag": "interview_preparation",
+      "patterns": [
+        "how to prepare for interview",
+        "crack interview tips",
+        "interview preparation",
+        "technical interview help"
+      ],
+      "responses": [
+        "Revise fundamentals, practice common questions, and explain your projects clearly. Mock interviews are non-negotiable.",
+        "If you can’t explain your project clearly, you’re not prepared."
+      ]
+    },
+
+    {
+      "tag": "salary_expectation",
+      "patterns": [
+        "salary for freshers",
+        "expected salary",
+        "how much salary can i get",
+        "starting salary india"
+      ],
+      "responses": [
+        "In India, entry-level tech roles usually range from 3 to 8 LPA depending on skills and company.",
+        "Salary grows faster with skill upgrades and company switches, not loyalty."
+      ]
+    },
+
+    {
+      "tag": "job_vs_higher_studies",
+      "patterns": [
+        "job or masters",
+        "should i do ms",
+        "mba or job",
+        "higher studies or work"
+      ],
+      "responses": [
+        "Choose masters if you need specialization or global exposure. Choose job if you need money and practical experience now.",
+        "Don’t do masters just to avoid unemployment."
+      ]
+    },
+
+    {
+      "tag": "confidence_building",
+      "patterns": [
+        "i lack confidence",
+        "how to build confidence",
+        "nervous for job",
+        "low confidence"
+      ],
+      "responses": [
+        "Confidence comes from preparation. Practice daily, improve communication, and track small wins.",
+        "If you avoid challenges, confidence will never grow."
+      ]
+    },
+
+    {
+      "tag": "career_switch",
+      "patterns": [
+        "how to switch career",
+        "career change",
+        "switching from non tech to tech",
+        "career transition help"
+      ],
+      "responses": [
+        "Identify required skills, learn basics, build beginner projects, and apply consistently. Expect 6–12 months transition time.",
+        "Career switching is possible, but it demands disciplined effort."
+      ]
+    },
+
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I didn’t understand that clearly. Ask specifically about a career path, skills, jobs, or higher studies.",
+        "Be specific. What exactly do you want help with?"
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "thank you",
+        "see you",
+        "thanks"
+      ],
+      "responses": [
+        "Good. Take action instead of just collecting advice.",
+        "All the best. Execution matters more than motivation."
+      ]
+    }
+
+  ]
+}

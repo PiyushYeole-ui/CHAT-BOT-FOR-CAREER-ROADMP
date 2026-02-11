@@ -1,0 +1,7 @@
+nltk
+numpy
+tensorflow-cpu
+flask
+setuptools
+
+gunicorn
